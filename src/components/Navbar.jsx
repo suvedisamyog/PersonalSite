@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { CloseIcon, MenuIcon, MoonIcon, SunIcon } from './Icons.jsx';
+import { LINKS } from '../data.js';
+import { CloseIcon, DownloadIcon, MenuIcon, MoonIcon, SunIcon } from './Icons.jsx';
 
 export default function Navbar({ tabs, active, onSelect, theme, onToggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -85,6 +86,17 @@ export default function Navbar({ tabs, active, onSelect, theme, onToggleTheme })
         </nav>
 
         <div className="nav-actions">
+          <a
+            className="nav-cv"
+            href={`${import.meta.env.BASE_URL}${LINKS.resume}`}
+            download="subedi-samyog-resume.pdf"
+            title="Download CV (PDF)"
+            aria-label="Download CV (PDF)"
+          >
+            <DownloadIcon size={15} />
+            <span className="nav-cv-label">CV</span>
+          </a>
+
           <button
             type="button"
             className="theme-toggle"

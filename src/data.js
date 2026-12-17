@@ -29,6 +29,7 @@ export const LINKS = {
   whatsapp: 'https://wa.me/@suvedi.samyog',
   whatsappUsername: '@suvedi.samyog',
   profile: 'https://samyogsubedi.com.np',
+  resume: 'assets/subedi-samyog-resume.pdf',
 };
 
 export const EXPERIENCE = [

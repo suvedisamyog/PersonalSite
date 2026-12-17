@@ -150,3 +150,9 @@ export const CloseIcon = (p) => (
     <path d="M6 6l12 12M18 6 6 18" />
   </Svg>
 );
+
+export const DownloadIcon = (p) => (
+  <Svg {...stroke} {...p}>
+    <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+  </Svg>
+);

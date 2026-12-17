@@ -1392,6 +1392,57 @@ kbd {
     scroll-behavior: auto !important;
   }
 }
-.accent{
+.accent {
   color: var(--accent);
+}
+
+/* ---------- Navbar Download CV button ---------- */
+.nav-cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 38px;
+  padding: 0 13px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--border));
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  white-space: nowrap;
+  animation: cv-blink 2.2s ease-in-out infinite;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.nav-cv:hover {
+  animation: none;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.nav-cv:active {
+  transform: translateY(1px);
+}
+
+@keyframes cv-blink {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 45%, transparent);
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+    opacity: 1;
+  }
+  50% {
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 0%, transparent);
+    border-color: var(--accent);
+    opacity: 0.78;
+  }
+}
+
+@media (max-width: 440px) {
+  .nav-cv {
+    padding: 0 10px;
+  }
 }
